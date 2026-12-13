@@ -38,6 +38,7 @@ Salida:
 13 casos de prueba (3 son documentos propios inventados: una factura de dos páginas con el total en la segunda,
 una cuenta de cobro con el total escrito en letras y una factura de EE. UU. en dólares).
 La salida completa de `python evaluar.py` está en `resultados.txt`.
+Pasan los 13 casos (13 de 13): los 52 campos evaluados coinciden con las respuestas esperadas.
 
 | Modelo | Precisión | Tiempo promedio |
 |---|---|---|
