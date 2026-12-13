@@ -1,0 +1,17 @@
+cuenta-de-cobro-01.pdf: OK
+cuenta-de-cobro-02.pdf: OK
+cuenta-de-cobro-03.pdf: OK
+factura-01.pdf: OK
+factura-02.pdf: OK
+factura-03.pdf: OK
+factura-04.pdf: OK
+factura-05.pdf: OK
+factura-06.pdf: OK
+factura-07.pdf: OK
+factura-08.pdf: OK
+factura-09.pdf: OK
+factura-10.pdf: OK
+
+Modelo: nvidia/nemotron-3.5-lightning:free
+Precisión: 52/52 campos (100%)
+Tiempo promedio por documento: 20.4 s

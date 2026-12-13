@@ -55,5 +55,5 @@ def limpiar(contenido: str) -> str:
 
 
 if __name__ == "__main__":
-    factura = extraer(texto_de_pdf("casos/factura-09.pdf"))
+    factura = extraer(texto_de_pdf("casos/cuenta-de-cobro-03.pdf"))
     print(factura.model_dump_json(indent=2))
